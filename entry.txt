@@ -1,0 +1,1 @@
+It works on my machine — the client double-clicked 'Checkout' at the 10 a.m. demo and ordered 200 toasters, so the bug is his finger, not my code.
